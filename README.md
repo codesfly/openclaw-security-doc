@@ -1,5 +1,7 @@
 # OpenClaw Security Doc (AI-first)
 
+English version: [README.en.md](README.en.md)
+
 这份仓库是给 **“直接丢给 OpenClaw 让它做”** 的安全配置文档。目标：
 - 最小暴露（控制面不裸奔）
 - 最小权限（agent/工具按角色分级）
