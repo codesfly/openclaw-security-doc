@@ -37,6 +37,13 @@ openclaw security audit --deep
 openclaw update status
 ```
 
+
+## 额外内容：安全提示词模板
+
+- `prompts/安全提示词模板-SOUL_AGENTS_USER_HEARTBEAT.md`
+  - 提供 SOUL / AGENTS / USER / HEARTBEAT 四类脱敏模板
+  - 用于统一“外发先确认、破坏性先确认、最小权限、脱敏记录”等安全行为
+
 ## 安全原则
 
 - 不要把真实 token / bot key / 私有 IP 提交到仓库
